@@ -2,7 +2,7 @@
 <html>
 
   <head>
-	<meta name="generator" content="Hugo 0.91.2" />
+	<meta name="generator" content="Hugo 0.158.0">
 
   <title>
       
@@ -21,6 +21,17 @@
 <div class="h-feed">
 
 	
+	
+	  <div class="h-entry">
+		
+
+		<a href="https://sett.ee/2026/12/03/im-thinking-that-im-gonna.html" class="u-url"><time class="dt-published" datetime="2026-12-03 18:34:01 -0500">Dec 3, 2026</time></a>
+
+		<div class="e-content">
+			 <p>i&rsquo;m thinking that i&rsquo;m gonna get addicted to the way that elements are populated on my website live and once i get this dialled in the website is gonna be a hive of activity as we have things appearing and showing on the site in different places and bring in life elements from youtube. transmedia!</p>
+
+		</div>
+	  </div>
 	
 	  <div class="h-entry">
 		
@@ -53,7 +64,7 @@
 
 		<div class="e-content">
 			 <p>we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!</p>
-<img src="uploads/2026/2a78095318.webp" width="600" height="600" alt="">
+<img src="uploads/2026/bee1ddd157.webp" width="600" height="600" alt="">
 
 		</div>
 	  </div>
@@ -76,7 +87,7 @@
 
 		<div class="e-content">
 			 <p>just realizing in the future it&rsquo;s still gonna be raining acid.</p>
-<img src="uploads/2026/4483d183b8.webp" width="600" height="600" alt="">
+<img src="https://eu.uploads.micro.blog/244471/2026/4483d183b8.webp" width="600" height="600" alt="">
 
 		</div>
 	  </div>
@@ -710,38 +721,31 @@
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -755,24 +759,20 @@
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -5471,38 +5471,31 @@ mouser heavy industries Xx</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -5516,24 +5509,20 @@ mouser heavy industries Xx</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -6405,38 +6394,31 @@ mouse.</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -6450,24 +6432,20 @@ mouse.</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -6997,7 +6975,7 @@ teambumholio x</p>
 Several eateries have announced free food options specifically for SNAP card holders affected by the shutdown. Here&rsquo;s a summary based on recent reports:</p>
 <ul>
 <li>
-<p><strong>The Oakley Kitchen &amp; Cocktails</strong> (Nutley, Essex County): Offers a free kids' meal or cheese pizza to children under 18, seniors over 65, disabled individuals, and military veterans. Requires showing a SNAP card or government ID. Available until benefits are restored or the restaurant can no longer sustain it - <a href="https://maps.app.goo.gl/nLwka67Lag7cYjyy9">map</a></p>
+<p><strong>The Oakley Kitchen &amp; Cocktails</strong> (Nutley, Essex County): Offers a free kids&rsquo; meal or cheese pizza to children under 18, seniors over 65, disabled individuals, and military veterans. Requires showing a SNAP card or government ID. Available until benefits are restored or the restaurant can no longer sustain it - <a href="https://maps.app.goo.gl/nLwka67Lag7cYjyy9">map</a></p>
 </li>
 <li>
 <p><strong>K&amp;A Bagel Cafe</strong> (Cherry Hill, Camden County): Provides free bags of bagels (approximately a dozen per bag) from 12:30 p.m. to 1 p.m., Wednesday through Sunday. SNAP recipients can participate by showing their SNAP or EBT card; no additional questions asked. Continues through the shutdown. <a href="https://maps.app.goo.gl/gKsqomGG2LD5SYAP9">map</a></p>
@@ -7006,7 +6984,7 @@ Several eateries have announced free food options specifically for SNAP card hol
 <p><strong>The Tracks Deli</strong> (Vernon Township, Sussex County): Distributes free bagged lunches including a turkey or ham sandwich, chips, and water, starting Saturday (November 2, 2025). Requires showing a SNAP card to the cashier; no judgment or further questions. <a href="https://maps.app.goo.gl/auZ2decuyS9FEuQE6">map</a></p>
 </li>
 <li>
-<p><strong>Tony’s Baltimore Grill</strong> (Atlantic City, Atlantic County): Serves free kids' meals (one per child, with the child present), allowing as many as needed per family. Requires presenting a SNAP card. Starts November 1 and continues during the shutdown. <a href="https://maps.app.goo.gl/vjwZhPRCvUm3e7R76">map</a></p>
+<p><strong>Tony’s Baltimore Grill</strong> (Atlantic City, Atlantic County): Serves free kids&rsquo; meals (one per child, with the child present), allowing as many as needed per family. Requires presenting a SNAP card. Starts November 1 and continues during the shutdown. <a href="https://maps.app.goo.gl/vjwZhPRCvUm3e7R76">map</a></p>
 </li>
 <li>
 <p><strong>Dough Dash Pizza</strong> (Pine Brook, Morris County): Provides free pizzas to anyone showing a SNAP card. Available until the government reopens or SNAP benefits are restored. <a href="https://maps.app.goo.gl/Q67ZhfUTwqZ26u2y6">map</a></p>
@@ -7019,69 +6997,69 @@ Beyond these restaurants, SNAP card holders can access community resources for m
 <li>Food Bank of South Jersey (<a href="foodbanksj.org">foodbanksj.org</a>) for southern areas, with mobile distributions.</li>
 <li>NJ 211 (<a href="nj211.org">nj211.org</a>) for a directory of over 500 food programs, including those providing prepared meals.</li>
 </ul>
-<p>These are especially relevant now, as food banks are bracing for increased demand. Programs like Good Food Bucks double SNAP benefits for fresh produce at farmers' markets and select retailers, though this focuses on groceries rather than prepared meals.</p>
+<p>These are especially relevant now, as food banks are bracing for increased demand. Programs like Good Food Bucks double SNAP benefits for fresh produce at farmers&rsquo; markets and select retailers, though this focuses on groceries rather than prepared meals.</p>
 <p><strong>Uncertainty and Recommendations</strong></p>
 <p>Given the fluid situation with the shutdown, it&rsquo;s advisable to contact these locations directly for confirmation, as offers could expand or change. If no restaurants are nearby, prioritize food banks or call 211 for immediate assistance. State officials encourage checking SNAP balances and exploring local networks for temporary help.</p>
 <hr>
-<p>The Supplemental Nutrition Assistance Program (SNAP), administered by the U.S. Department of Agriculture (USDA), provides essential food aid to low-income individuals and families across the United States, helping them purchase groceries through an Electronic Benefits Transfer (EBT) card accepted at most food retailers and some farmers' markets. In New Jersey, over 826,000 residents—about 9% of the population—rely on SNAP, with approximately 40% of recipients being children. Eligibility depends on factors like income, resources, and household size, and benefits are typically used for unprepared foods such as fruits, vegetables, meats, and dairy, but not for hot prepared meals, alcohol, tobacco, or non-food items.</p>
+<p>The Supplemental Nutrition Assistance Program (SNAP), administered by the U.S. Department of Agriculture (USDA), provides essential food aid to low-income individuals and families across the United States, helping them purchase groceries through an Electronic Benefits Transfer (EBT) card accepted at most food retailers and some farmers&rsquo; markets. In New Jersey, over 826,000 residents—about 9% of the population—rely on SNAP, with approximately 40% of recipients being children. Eligibility depends on factors like income, resources, and household size, and benefits are typically used for unprepared foods such as fruits, vegetables, meats, and dairy, but not for hot prepared meals, alcohol, tobacco, or non-food items.</p>
 <p>Under normal conditions, SNAP does not allow purchases of hot, prepared meals at restaurants, with a key exception: the Restaurant Meals Program (RMP). This optional state program permits certain vulnerable SNAP recipients—such as the elderly (aged 60+), disabled individuals, or those experiencing homelessness—to use their EBT cards for affordable prepared meals at participating restaurants. Participating restaurants must be approved by the state, offer meals at discounted prices, and display specific signage indicating RMP acceptance. However, only a limited number of states have adopted the RMP, including Arizona, California, Illinois, Maryland, Massachusetts, Michigan, New York, Rhode Island, and Virginia. New Jersey is not among them, meaning standard SNAP benefits in the state cannot be used for restaurant meals, focusing instead on grocery purchases.</p>
 <p>The current context, as of October 31, 2025, is complicated by a federal government shutdown that has depleted funding for SNAP, with benefits set to pause nationwide starting November 1, 2025, unless resolved. This affects over 42 million Americans, including nearly 1 million in New Jersey, leaving many without resources for food. In response, community efforts have emerged, with food banks ramping up distributions and independent restaurants offering temporary free meals to SNAP card holders as a bridge during the crisis. These offers are not part of an official state program but reflect grassroots initiatives, often requiring proof of SNAP eligibility via the card to ensure aid reaches those impacted.</p>
 <h3 id="overview-of-restaurant-offers-in-new-jersey">Overview of Restaurant Offers in New Jersey</h3>
 <p>The following table summarizes the known restaurants providing free meals or food items to SNAP recipients, based on verified reports. These are concentrated in various counties and prioritize groups like children and seniors. Note that offers may be subject to change, and contacting the location is recommended.</p>
 <table>
-<thead>
-<tr>
-<th>Restaurant Name</th>
-<th>Location (County)</th>
-<th>Offer Details</th>
-<th>Requirements</th>
-<th>Duration</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>The Oakley Kitchen &amp; Cocktails</td>
-<td>Nutley (Essex)</td>
-<td>Free kids' meal or cheese pizza for children under 18, seniors over 65, disabled individuals, and veterans.</td>
-<td>Show SNAP card or government ID.</td>
-<td>Until SNAP benefits restored.</td>
-</tr>
-<tr>
-<td>K&amp;A Bagel Cafe</td>
-<td>Cherry Hill (Camden)</td>
-<td>Free bag of ~12 bagels, available 12:30–1 p.m., Wednesday–Sunday.</td>
-<td>Show SNAP or EBT card.</td>
-<td>Through the shutdown.</td>
-</tr>
-<tr>
-<td>The Tracks Deli</td>
-<td>Vernon Township (Sussex)</td>
-<td>Free bagged lunch: turkey/ham sandwich, chips, water; starts November 2.</td>
-<td>Show SNAP card.</td>
-<td>Until SNAP benefits restored.</td>
-</tr>
-<tr>
-<td>Tony’s Baltimore Grill</td>
-<td>Atlantic City (Atlantic)</td>
-<td>Free kids' meals (one per child, child must be present); unlimited per family.</td>
-<td>Present SNAP card.</td>
-<td>During the shutdown, starting Nov. 1.</td>
-</tr>
-<tr>
-<td>Dough Dash Pizza</td>
-<td>Pine Brook (Morris)</td>
-<td>Free pizzas.</td>
-<td>Show SNAP card.</td>
-<td>Until government reopens or benefits restored.</td>
-</tr>
-</tbody>
+  <thead>
+      <tr>
+          <th>Restaurant Name</th>
+          <th>Location (County)</th>
+          <th>Offer Details</th>
+          <th>Requirements</th>
+          <th>Duration</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>The Oakley Kitchen &amp; Cocktails</td>
+          <td>Nutley (Essex)</td>
+          <td>Free kids&rsquo; meal or cheese pizza for children under 18, seniors over 65, disabled individuals, and veterans.</td>
+          <td>Show SNAP card or government ID.</td>
+          <td>Until SNAP benefits restored.</td>
+      </tr>
+      <tr>
+          <td>K&amp;A Bagel Cafe</td>
+          <td>Cherry Hill (Camden)</td>
+          <td>Free bag of ~12 bagels, available 12:30–1 p.m., Wednesday–Sunday.</td>
+          <td>Show SNAP or EBT card.</td>
+          <td>Through the shutdown.</td>
+      </tr>
+      <tr>
+          <td>The Tracks Deli</td>
+          <td>Vernon Township (Sussex)</td>
+          <td>Free bagged lunch: turkey/ham sandwich, chips, water; starts November 2.</td>
+          <td>Show SNAP card.</td>
+          <td>Until SNAP benefits restored.</td>
+      </tr>
+      <tr>
+          <td>Tony’s Baltimore Grill</td>
+          <td>Atlantic City (Atlantic)</td>
+          <td>Free kids&rsquo; meals (one per child, child must be present); unlimited per family.</td>
+          <td>Present SNAP card.</td>
+          <td>During the shutdown, starting Nov. 1.</td>
+      </tr>
+      <tr>
+          <td>Dough Dash Pizza</td>
+          <td>Pine Brook (Morris)</td>
+          <td>Free pizzas.</td>
+          <td>Show SNAP card.</td>
+          <td>Until government reopens or benefits restored.</td>
+      </tr>
+  </tbody>
 </table>
 <p>These initiatives highlight a community response to the shutdown&rsquo;s impact, with restaurants like The Oakley and Tony’s Baltimore Grill explicitly targeting families and vulnerable populations. Similar efforts have appeared in other states, but New Jersey&rsquo;s are notably localized.</p>
 <h3 id="broader-food-assistance-landscape-in-new-jersey">Broader Food Assistance Landscape in New Jersey</h3>
 <p>For those without access to these restaurants, New Jersey offers a robust network of alternative resources. The state&rsquo;s SNAP program, managed by the Department of Human Services, encourages recipients to use remaining balances and connect with local support. Food banks are preparing for heightened demand, with organizations like the Community Food Bank of New Jersey serving northern counties (Bergen, Essex, etc.) and the Food Bank of South Jersey covering southern areas (Atlantic, Camden, etc.). These often provide prepared meals, groceries, or mobile pantries, and some may request a SNAP card for verification.</p>
 <p>Additional programs include:</p>
 <ul>
-<li><strong>Good Food Bucks</strong>: Doubles SNAP benefits for fresh produce at participating farmers' markets, grocery stores, and farm stands—no signup needed.</li>
+<li><strong>Good Food Bucks</strong>: Doubles SNAP benefits for fresh produce at participating farmers&rsquo; markets, grocery stores, and farm stands—no signup needed.</li>
 <li><strong>Senior Nutrition Programs</strong>: Through Area Agencies on Aging, provides at least one hot meal daily for those 60+ and spouses, with no income limit but needs assessment.</li>
 <li><strong>WIC Integration</strong>: For women and children, supplements SNAP with nutritional foods; unaffected by the shutdown in some aspects.</li>
 </ul>
@@ -7812,38 +7790,31 @@ Beyond these restaurants, SNAP card holders can access community resources for m
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -7857,24 +7828,20 @@ Beyond these restaurants, SNAP card holders can access community resources for m
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -8723,38 +8690,31 @@ Beyond these restaurants, SNAP card holders can access community resources for m
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -8768,24 +8728,20 @@ Beyond these restaurants, SNAP card holders can access community resources for m
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -9552,38 +9508,31 @@ humble heavy industries</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -9597,24 +9546,20 @@ humble heavy industries</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -10063,38 +10008,31 @@ humble heavy industries</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -10108,24 +10046,20 @@ humble heavy industries</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -10904,38 +10838,31 @@ humble heavy industries</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -10949,24 +10876,20 @@ humble heavy industries</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -11847,38 +11770,31 @@ humble heavy industries</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -11892,24 +11808,20 @@ humble heavy industries</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -12484,38 +12396,31 @@ humble heavy industries</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -12529,24 +12434,20 @@ humble heavy industries</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -13194,38 +13095,31 @@ because of today it already does.</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -13239,24 +13133,20 @@ because of today it already does.</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -14047,38 +13937,31 @@ mouse x</p>
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -14092,24 +13975,20 @@ mouse x</p>
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -14863,38 +14742,31 @@ function copyToClipboard(text) {
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -14908,24 +14780,20 @@ function copyToClipboard(text) {
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');
@@ -15542,38 +15410,31 @@ function copyToClipboard(text) {
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
 
-  /**
-   * Sets up thumbnail for video wrapper
-   * @param {HTMLImageElement} thumbnail - Thumbnail element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} customThumb - Custom thumbnail URL
-   */
+  
+
   function setupThumbnail(thumbnail, kind, customThumb) {
     if (!thumbnail) return;
 
     if (customThumb) {
-      // Use custom thumbnail
+      
       thumbnail.onerror = null;
       thumbnail.src = customThumb;
     } else if (kind.type === 'playlist') {
-      // Use playlist placeholder
+      
       thumbnail.src = getPlaylistPlaceholder();
     } else if (kind.type === 'video' && kind.id) {
-      // Use YouTube thumbnail with fallback
+      
       thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/maxresdefault.jpg`;
       thumbnail.onerror = () => {
         thumbnail.onerror = null;
         thumbnail.src = `${CONSTANTS.YOUTUBE_IMG_DOMAIN}/vi/${kind.id}/0.jpg`;
       };
     }
-    // For unknown type, keep the default placeholder
+    
   }
 
-  /**
-   * Creates embed URL for video or playlist
-   * @param {Object} kind - Parsed video/playlist info
-   * @returns {string} Embed URL or empty string if invalid
-   */
+  
+
   function createEmbedUrl(kind) {
     if (kind.type === 'playlist' && kind.id) {
       return `${CONSTANTS.YOUTUBE_NOCOOKIE_DOMAIN}/embed/videoseries?list=${encodeURIComponent(kind.id)}&${CONSTANTS.EMBED_PARAMS}`;
@@ -15587,24 +15448,20 @@ function copyToClipboard(text) {
     return '';
   }
 
-  /**
-   * Creates and loads iframe embed
-   * @param {HTMLElement} wrapper - Video wrapper element
-   * @param {Object} kind - Parsed video/playlist info
-   * @param {string} title - Video title
-   */
+  
+
   function loadEmbed(wrapper, kind, title) {
     if (wrapper.dataset.isLoaded === 'true') return;
 
     const embedUrl = createEmbedUrl(kind);
     if (!embedUrl) {
       console.error('Unable to create embed URL - invalid video/playlist ID');
-      // Show error message to user
+      
       wrapper.innerHTML = '<div style="padding: 2em; text-align: center; color: #fff;">Unable to load video. Please check the video ID.</div>';
       return;
     }
 
-    // Create iframe
+    
     const iframe = document.createElement('iframe');
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('loading', 'lazy');

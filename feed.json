@@ -7,10 +7,18 @@
 	"items": [
 		
 			{
+				"id": "http://humble.micro.blog/2026/12/06/all-themes-in-upsampled-to.html",
+				
+				"content_html": "<p>all 365 themes in, upsampled to 4k. put on gumroad. having neon is just helping me to build things out that I have always wanted to make and honestly it&rsquo;s giving me vibes. so stoked.</p>\n",
+				"content_text": "all 365 themes in, upsampled to 4k. put on gumroad. having neon is just helping me to build things out that I have always wanted to make and honestly it's giving me vibes. so stoked. \n",
+				"date_published": "2026-12-06T13:58:25-05:00",
+				"url": "https://sett.ee/2026/12/06/all-themes-in-upsampled-to.html"
+			},
+			{
 				"id": "http://humble.micro.blog/2026/12/05/lore-you-gotta-have-lore.html",
 				
-				"content_html": "<p>lore. you gotta have lore. so tickbox, we have lore. i&rsquo;m not sure how it&rsquo;s all gonna hang together right now, i&rsquo;m thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!</p>\n<img src=\"uploads/2026/792369b689.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
-				"content_text": "lore. you gotta have lore. so tickbox, we have lore. i'm not sure how it's all gonna hang together right now, i'm thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!\n\n<img src=\"uploads/2026/792369b689.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"content_html": "<p>lore. you gotta have lore. so tickbox, we have lore. i&rsquo;m not sure how it&rsquo;s all gonna hang together right now, i&rsquo;m thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!</p>\n<img src=\"uploads/2026/af0eba4762.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"content_text": "lore. you gotta have lore. so tickbox, we have lore. i'm not sure how it's all gonna hang together right now, i'm thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!\n\n<img src=\"uploads/2026/af0eba4762.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
 				"date_published": "2026-12-05T20:50:54-05:00",
 				"url": "https://sett.ee/2026/12/05/lore-you-gotta-have-lore.html"
 			},
@@ -41,16 +49,16 @@
 			{
 				"id": "http://humble.micro.blog/2026/11/30/just-took-my-social-media.html",
 				
-				"content_html": "<p>just took my social media scheduler and got google neon to port it to rust, to say it did a good job is an understatement, moving to vps will be much easier now.  but also, speed baby, currently ghosting my python instance to see how it handles everything.</p>\n<img src=\"uploads/2026/paste-de9821a3.webp\" width=\"600\" height=\"93\" alt=\"\">\n",
-				"content_text": "just took my social media scheduler and got google neon to port it to rust, to say it did a good job is an understatement, moving to vps will be much easier now.  but also, speed baby, currently ghosting my python instance to see how it handles everything.\n\n<img src=\"uploads/2026/paste-de9821a3.webp\" width=\"600\" height=\"93\" alt=\"\">\n",
+				"content_html": "<p>just took my social media scheduler and got google neon to port it to rust, to say it did a good job is an understatement, moving to vps will be much easier now.  but also, speed baby, currently ghosting my python instance to see how it handles everything.</p>\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-de9821a3.webp\" width=\"600\" height=\"93\" alt=\"\">\n",
+				"content_text": "just took my social media scheduler and got google neon to port it to rust, to say it did a good job is an understatement, moving to vps will be much easier now.  but also, speed baby, currently ghosting my python instance to see how it handles everything.\n\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-de9821a3.webp\" width=\"600\" height=\"93\" alt=\"\">\n",
 				"date_published": "2026-11-30T07:04:17-05:00",
 				"url": "https://sett.ee/2026/11/30/just-took-my-social-media.html"
 			},
 			{
 				"id": "http://humble.micro.blog/2026/11/28/we-are-heading-out-on.html",
 				
-				"content_html": "<p>we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!</p>\n<img src=\"uploads/2026/cbf4b01644.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!\n\n<img src=\"uploads/2026/cbf4b01644.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!</p>\n<img src=\"uploads/2026/1faa42ea20.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!\n\n<img src=\"uploads/2026/1faa42ea20.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-11-28T17:38:10-05:00",
 				"url": "https://sett.ee/2026/11/28/we-are-heading-out-on.html"
 			},

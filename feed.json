@@ -7,6 +7,46 @@
 	"items": [
 		
 			{
+				"id": "http://humble.micro.blog/2026/12/10/just-realized-that-i-can.html",
+				
+				"content_html": "<p>just realized that i can probably re-write this to make it all up using much smaller .svg files (messing with something for automated live streams elsewhere) &ndash; generated after each engine runs on videos for the day i make as part of my testing process! &ndash; <a href=\"https://files.vibecoders.stream/f6fef8qjug\">files.vibecoders.stream/f6fef8qju&hellip;</a></p>\n<img src=\"uploads/2026/paste-639e220d.png\" width=\"600\" height=\"409\" alt=\"\">\n",
+				"content_text": "just realized that i can probably re-write this to make it all up using much smaller .svg files (messing with something for automated live streams elsewhere) -- generated after each engine runs on videos for the day i make as part of my testing process! -- [files.vibecoders.stream/f6fef8qju...](https://files.vibecoders.stream/f6fef8qjug)\n\n<img src=\"uploads/2026/paste-639e220d.png\" width=\"600\" height=\"409\" alt=\"\">\n",
+				"date_published": "2026-12-10T12:36:39-05:00",
+				"url": "https://sett.ee/2026/12/10/just-realized-that-i-can.html"
+			},
+			{
+				"id": "http://humble.micro.blog/2026/12/10/i-sat-there-looking-at.html",
+				
+				"content_html": "<p>i sat there looking at google neon without any usage left, the red lettering of the days until the reset. it cut like a knife &ndash; the displacement between access to burning tokens &ndash; like a guy in a nyc subway with no water in summer, we gotta find ways to prepare for every situation in life!</p>\n",
+				"content_text": "i sat there looking at google neon without any usage left, the red lettering of the days until the reset. it cut like a knife -- the displacement between access to burning tokens -- like a guy in a nyc subway with no water in summer, we gotta find ways to prepare for every situation in life!\n",
+				"date_published": "2026-12-10T08:41:54-05:00",
+				"url": "https://sett.ee/2026/12/10/i-sat-there-looking-at.html"
+			},
+			{
+				"id": "http://humble.micro.blog/2026/12/09/hard-to-believe-that-i.html",
+				
+				"content_html": "<p>hard to believe that i might have been just concerned about getting an advert calendar out this time of year where as of now i&rsquo;m probably producing the work of at least a 25/50x on previous output, once this is headless and just needs me to steer, off to the races, back to analog!</p>\n",
+				"content_text": "hard to believe that i might have been just concerned about getting an advert calendar out this time of year where as of now i'm probably producing the work of at least a 25/50x on previous output, once this is headless and just needs me to steer, off to the races, back to analog!\n",
+				"date_published": "2026-12-09T18:06:46-05:00",
+				"url": "https://sett.ee/2026/12/09/hard-to-believe-that-i.html"
+			},
+			{
+				"id": "http://humble.micro.blog/2026/12/09/ive-not-even-marketed-this.html",
+				
+				"content_html": "<p>i&rsquo;ve not even marketed this yet so i guess i should blast this out, <a href=\"https://humbleha.us/apps/humblewatch\">humbleha.us/apps/humb&hellip;</a> is live and for sale on gumroad, it&rsquo;s notarized and all that as i have an apple developer account. if you have a mac and you watch a bunch of live streamers, vibe-coders, i built it for you!</p>\n<img src=\"uploads/2026/a80fc82b96.webp\" width=\"600\" height=\"280\" alt=\"\">\n",
+				"content_text": "i've not even marketed this yet so i guess i should blast this out, [humbleha.us/apps/humb...](https://humbleha.us/apps/humblewatch) is live and for sale on gumroad, it's notarized and all that as i have an apple developer account. if you have a mac and you watch a bunch of live streamers, vibe-coders, i built it for you!\n\n<img src=\"uploads/2026/a80fc82b96.webp\" width=\"600\" height=\"280\" alt=\"\">\n",
+				"date_published": "2026-12-09T11:19:00-05:00",
+				"url": "https://sett.ee/2026/12/09/ive-not-even-marketed-this.html"
+			},
+			{
+				"id": "http://humble.micro.blog/2026/12/09/new-work-flow-unlocked-while.html",
+				
+				"content_html": "<p>new work flow unlocked, while walking the dog i talk to muse agent.<br>\nhe mocks up a html5/web version with the basic features.<br>\ngrab the .zip file, bring that into desktop, fable 5.2 and an army of subagents.<br>\ngoes at it until i get what i want. simples. clean. daily.</p>\n",
+				"content_text": "new work flow unlocked, while walking the dog i talk to muse agent.  \nhe mocks up a html5/web version with the basic features.  \ngrab the .zip file, bring that into desktop, fable 5.2 and an army of subagents.  \ngoes at it until i get what i want. simples. clean. daily.\n",
+				"date_published": "2026-12-09T10:43:05-05:00",
+				"url": "https://sett.ee/2026/12/09/new-work-flow-unlocked-while.html"
+			},
+			{
 				"id": "http://humble.micro.blog/2026/12/09/just-build-yourself-a-claude.html",
 				
 				"content_html": "<p>just build yourself a claude skill that does what you need over and over saving you so much time. literally in five minutes i had described how to handle any videos that appear in the screen recordings folder and it just, well edits them ready to go, stuff on deck today.</p>\n<p><video controls=\"controls\" playsinline=\"playsinline\" preload=\"none\" width=\"1904\" height=\"1080\" poster=\"https://eu.uploads.micro.blog/244471/2026/frames/1915292-0-c427ac.jpg\" src=\"https://cdn.uploads.micro.mov/244471/2026/196fe3c2-b87b-4918-8803-3397ae1ff950/playlist.m3u8\"></video></p>\n",
@@ -17,8 +57,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/12/09/currently-building-out-a-different.html",
 				
-				"content_html": "<p>currently building out a different kinda look and interface to a bigger problem i have with projects. i have an unorganized ai factory so i&rsquo;m creating different views and gamification elements to it so i can dip in and out, roast me, improve the areas that need work, income, etc.</p>\n<img src=\"uploads/2026/paste-e27d9918.png\" width=\"600\" height=\"343\" alt=\"\">\n",
-				"content_text": "currently building out a different kinda look and interface to a bigger problem i have with projects. i have an unorganized ai factory so i'm creating different views and gamification elements to it so i can dip in and out, roast me, improve the areas that need work, income, etc.\n\n<img src=\"uploads/2026/paste-e27d9918.png\" width=\"600\" height=\"343\" alt=\"\">\n",
+				"content_html": "<p>currently building out a different kinda look and interface to a bigger problem i have with projects. i have an unorganized ai factory so i&rsquo;m creating different views and gamification elements to it so i can dip in and out, roast me, improve the areas that need work, income, etc.</p>\n<img src=\"uploads/2026/paste-e27d9918.webp\" width=\"600\" height=\"343\" alt=\"\">\n",
+				"content_text": "currently building out a different kinda look and interface to a bigger problem i have with projects. i have an unorganized ai factory so i'm creating different views and gamification elements to it so i can dip in and out, roast me, improve the areas that need work, income, etc.\n\n<img src=\"uploads/2026/paste-e27d9918.webp\" width=\"600\" height=\"343\" alt=\"\">\n",
 				"date_published": "2026-12-09T08:52:05-05:00",
 				"url": "https://sett.ee/2026/12/09/currently-building-out-a-different.html"
 			},
@@ -49,8 +89,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/12/08/i-know-its-ugly-but.html",
 				
-				"content_html": "<p>i know it&rsquo;s ugly but it&rsquo;s my ugly. picked up the $99 plan for 5tb for the year. google ai pro, storage is nice. but google has compute too. so i built a queue system because it&rsquo;s clunky - work in progress!</p>\n<img src=\"uploads/2026/paste-28678934.webp\" width=\"600\" height=\"359\" alt=\"\">\n",
-				"content_text": "i know it's ugly but it's my ugly. picked up the $99 plan for 5tb for the year. google ai pro, storage is nice. but google has compute too. so i built a queue system because it's clunky - work in progress!\n\n<img src=\"uploads/2026/paste-28678934.webp\" width=\"600\" height=\"359\" alt=\"\">\n",
+				"content_html": "<p>i know it&rsquo;s ugly but it&rsquo;s my ugly. picked up the $99 plan for 5tb for the year. google ai pro, storage is nice. but google has compute too. so i built a queue system because it&rsquo;s clunky - work in progress!</p>\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-28678934.webp\" width=\"600\" height=\"359\" alt=\"\">\n",
+				"content_text": "i know it's ugly but it's my ugly. picked up the $99 plan for 5tb for the year. google ai pro, storage is nice. but google has compute too. so i built a queue system because it's clunky - work in progress!\n\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-28678934.webp\" width=\"600\" height=\"359\" alt=\"\">\n",
 				"date_published": "2026-12-08T09:42:12-05:00",
 				"url": "https://sett.ee/2026/12/08/i-know-its-ugly-but.html"
 			},
@@ -81,8 +121,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/12/05/lore-you-gotta-have-lore.html",
 				
-				"content_html": "<p>lore. you gotta have lore. so tickbox, we have lore. i&rsquo;m not sure how it&rsquo;s all gonna hang together right now, i&rsquo;m thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!</p>\n<img src=\"uploads/2026/cf6e16f0bd.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
-				"content_text": "lore. you gotta have lore. so tickbox, we have lore. i'm not sure how it's all gonna hang together right now, i'm thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!\n\n<img src=\"uploads/2026/cf6e16f0bd.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"content_html": "<p>lore. you gotta have lore. so tickbox, we have lore. i&rsquo;m not sure how it&rsquo;s all gonna hang together right now, i&rsquo;m thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!</p>\n<img src=\"uploads/2026/5ee0c9a437.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"content_text": "lore. you gotta have lore. so tickbox, we have lore. i'm not sure how it's all gonna hang together right now, i'm thinking maybe lots of streams, ai driven real time narrative with ai video experiments and a lot of virtualization of legacy, gotta have a binded chat across all the streams too, soon!\n\n<img src=\"uploads/2026/5ee0c9a437.webp\" width=\"600\" height=\"337\" alt=\"\">\n",
 				"date_published": "2026-12-05T20:50:54-05:00",
 				"url": "https://sett.ee/2026/12/05/lore-you-gotta-have-lore.html"
 			},
@@ -105,8 +145,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/11/30/great-night-sleep-i-love.html",
 				
-				"content_html": "<p>great night sleep, i love getting my whoop stats inline in my morning briefing with muse.  yep, i&rsquo;m that into this, agents are doing a lot of the heavy lifting so i can go faster.  why faster, so i can ultimately unload and enjoy each day rather than exist within it. big difference.</p>\n<img src=\"uploads/2026/paste-50ab117c.webp\" width=\"600\" height=\"559\" alt=\"\">\n",
-				"content_text": "great night sleep, i love getting my whoop stats inline in my morning briefing with muse.  yep, i'm that into this, agents are doing a lot of the heavy lifting so i can go faster.  why faster, so i can ultimately unload and enjoy each day rather than exist within it. big difference.\n\n<img src=\"uploads/2026/paste-50ab117c.webp\" width=\"600\" height=\"559\" alt=\"\">\n",
+				"content_html": "<p>great night sleep, i love getting my whoop stats inline in my morning briefing with muse.  yep, i&rsquo;m that into this, agents are doing a lot of the heavy lifting so i can go faster.  why faster, so i can ultimately unload and enjoy each day rather than exist within it. big difference.</p>\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-50ab117c.webp\" width=\"600\" height=\"559\" alt=\"\">\n",
+				"content_text": "great night sleep, i love getting my whoop stats inline in my morning briefing with muse.  yep, i'm that into this, agents are doing a lot of the heavy lifting so i can go faster.  why faster, so i can ultimately unload and enjoy each day rather than exist within it. big difference.\n\n<img src=\"https://eu.uploads.micro.blog/244471/2026/paste-50ab117c.webp\" width=\"600\" height=\"559\" alt=\"\">\n",
 				"date_published": "2026-11-30T10:17:25-05:00",
 				"url": "https://sett.ee/2026/11/30/great-night-sleep-i-love.html"
 			},
@@ -121,8 +161,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/11/28/we-are-heading-out-on.html",
 				
-				"content_html": "<p>we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!</p>\n<img src=\"uploads/2026/919342c029.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!\n\n<img src=\"uploads/2026/919342c029.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!</p>\n<img src=\"uploads/2026/57ef734797.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "we are heading out on an adventure this evening! a few little spots we have been wanting to do for a while, my wife loves to drive, she’s a real adventurer, one time around if done right is probably enough right?! Live it! don’t exist! LIVE!\n\n<img src=\"uploads/2026/57ef734797.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-11-28T17:38:10-05:00",
 				"url": "https://sett.ee/2026/11/28/we-are-heading-out-on.html"
 			},
@@ -153,8 +193,8 @@
 			{
 				"id": "http://humble.micro.blog/2026/10/02/the-more-i-play-with.html",
 				
-				"content_html": "<p>the more i play with ai the more i realize that i need to connect to it remotely and i need it to be working &ldquo;24/7&rdquo; around the clock on everything that frustrates us about day to day life. it&rsquo;s already doing a bunch of heavy lifting but it could do more.</p>\n<img src=\"uploads/2026/9570686fb9.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "the more i play with ai the more i realize that i need to connect to it remotely and i need it to be working \"24/7\" around the clock on everything that frustrates us about day to day life. it's already doing a bunch of heavy lifting but it could do more.\n\n<img src=\"uploads/2026/9570686fb9.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>the more i play with ai the more i realize that i need to connect to it remotely and i need it to be working &ldquo;24/7&rdquo; around the clock on everything that frustrates us about day to day life. it&rsquo;s already doing a bunch of heavy lifting but it could do more.</p>\n<img src=\"https://eu.uploads.micro.blog/244471/2026/9570686fb9.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "the more i play with ai the more i realize that i need to connect to it remotely and i need it to be working \"24/7\" around the clock on everything that frustrates us about day to day life. it's already doing a bunch of heavy lifting but it could do more.\n\n<img src=\"https://eu.uploads.micro.blog/244471/2026/9570686fb9.webp\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-10-02T10:20:48-05:00",
 				"url": "https://sett.ee/2026/10/02/the-more-i-play-with.html"
 			},
